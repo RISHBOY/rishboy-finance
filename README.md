@@ -124,7 +124,7 @@ The project is prepared for `https://rishboy-finance.rishboy.vip`.
 
 ### 1. Create a GitHub repository and upload the source
 
-1. Sign in to GitHub and create a new **public** repository, for example `mr-rishboy-finance`. GitHub Free supports Pages for public repositories.
+1. Sign in to GitHub and create a new **public** repository, for example `rishboy-finance`. GitHub Free supports Pages for public repositories.
 2. Do not initialize it with a README, license, or `.gitignore` because this project already contains those files.
 3. Extract this ZIP. Open PowerShell in the `myfinance` project folder.
 4. Run these commands, replacing `YOUR_GITHUB_USERNAME` with your GitHub username:
@@ -132,9 +132,9 @@ The project is prepared for `https://rishboy-finance.rishboy.vip`.
 ```powershell
 git init
 git add .
-git commit -m "Prepare MR RISHBOY Finance v1.1.1"
+git commit -m "Prepare RISHBOY Finance v1.1.1"
 git branch -M main
-git remote add origin https://github.com/YOUR_GITHUB_USERNAME/mr-rishboy-finance.git
+git remote add origin https://github.com/YOUR_GITHUB_USERNAME/rishboy-finance.git
 git push -u origin main
 ```
 
@@ -186,13 +186,13 @@ For every future APK update, use the same keystore and increase Android `version
 ### 5. Publish the APK for users to download
 
 1. In the GitHub repository, open **Releases → Create a new release**.
-2. Create a tag such as `v1.1.1` and title it `MR RISHBOY Finance v1.1.1`.
-3. Attach the signed APK and name the file exactly `MR-RISHBOY-Finance.apk`.
+2. Create a tag such as `v1.1.1` and title it `RISHBOY Finance v1.1.1`.
+3. Attach the signed APK and name the file exactly `RISHBOY-Finance.apk`.
 4. Publish the release.
 5. Edit `public/update.json` and set `apkUrl` to:
 
 ```text
-https://github.com/YOUR_GITHUB_USERNAME/mr-rishboy-finance/releases/latest/download/MR-RISHBOY-Finance.apk
+https://github.com/YOUR_GITHUB_USERNAME/rishboy-finance/releases/latest/download/RISHBOY-Finance.apk
 ```
 
 6. Commit and push the changed manifest:
