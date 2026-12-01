@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">RISHBOY Finance</string>
+    <string name="title_activity_main">RISHBOY Finance</string>
+    <string name="package_name">com.myfinance.app</string>
+    <string name="custom_url_scheme">com.myfinance.app</string>
+</resources>

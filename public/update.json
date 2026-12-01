@@ -1,0 +1,17 @@
+{
+  "app": "RISHBOY Finance",
+  "version": "1.2.0",
+  "releaseDate": "2026-12-01",
+  "title": "RISHBOY Finance 1.2.0",
+  "notes": [
+    "Improved mobile layout and safe-area spacing",
+    "RISHBOY branding",
+    "Person-based debt profiles and multiple loans per person",
+    "Equal debt splitting across multiple people",
+    "Individual partial repayment and collection tracking",
+    "Developer contact link in Settings"
+  ],
+  "websiteUrl": "https://rishboy-finance.rishboy.vip",
+  "apkUrl": "https://github.com/YOUR_GITHUB_USERNAME/mr-rishboy-finance/releases/latest/download/RISHBOY-Finance.apk",
+  "minSupportedVersion": "1.1.0"
+}
